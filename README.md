@@ -1,4 +1,4 @@
-# Daniel-Velasquez
+# Portfolio
 **Bioarchitecture • Regenerative Design • Rural Bioeconomy**  
 *(Also known as **Ediel Venova** during my early practice in natural building)*  
 
